@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <!-- local css file -->
+     <link rel="stylesheet" href="style.css">
+    <!-- font awesome 5  -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.4/css/all.min.css" integrity="sha512-1ycn6IcaQQ40/MKBW2W4Rhis/DbILU74C1vSrLJxCq57o941Ym01SwNsOMqvEBFlcgUa6xLiPY/NS5R+E6ztJQ==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <!-- bootstrap 5  -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+</head>
+<body>
+<!-- form  -->
+ <div class="container" id="form">
+	<header class="header d-flex flex-column justify-content-center">
+        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQpIHmaTHfHQ3FVanXIf8PqCvdDVDfO8cy_Dg&s" alt="">
+		<h2 id="title" class="text-center" style="color: rgba(0, 65, 169, 0.796);">Admit Card Generator</h2>
+	</header>
+	<div class="form-wrap">	
+		<form id="survey-form">
+			<div class="row">
+				<div class="col-md-6">
+					<div class="form-group">
+						<label id="name-label" for="name">First Name</label>
+						<input type="text" name="name" id="fNameInput" placeholder="Enter your name" class="form-control" required>
+					</div>
+				</div>
+                <div class="col-md-6">
+					<div class="form-group">
+						<label id="name-label" for="name">Last Name</label>
+						<input type="text" name="name" id="lNameInput" placeholder="Enter your name" class="form-control" required>
+					</div>
+				</div>
+				<div class="col-md-6">
+					<div class="form-group">
+						<label id="email-label" for="course">Course</label>
+						<select name="" id="courseSelect">
+                            <option value="" selected disabled>Select Course</option>
+                            <option value="Web Development">Web Development</option>
+                            <option value="UI/UX">UI/UX</option>
+                            <option value="Graphic Designing">Graphic Designing</option>
+                            <option value="AI & DS">AI & DS</option>
+                            <option value="Digital Marketing">Digital Marketing</option>
+                        </select>
+					</div>
+				</div>
+			
+				<div class="col-md-6">
+					<div class="form-group">
+						<label id="number-label" for="number">Roll</label>
+						<input type="number" name="number" id="rollInput"  class="form-control" placeholder="Enter roll number" >
+					</div>
+				</div>
+                <div class="col-md-6 ">
+					<div class="form-group">
+						<label id="number-label" for="number">Cover Photo</label>
+						<input type="file" accept="image/jpeg, image/png" name="number" id="imageInput"  class="form-control" placeholder="password" >
+					</div>
+				</div>
+				
+			</div>
+			
+			<div class="row">
+				<div class="col-md-4">
+					<button type="submit" id="getBtn" class="btn btn-primary btn-block">Get Admit Card</button>
+				</div>
+			</div>
+
+		</form>
+	</div>	
+</div>
+<!-- end s -->
+ <div class="card-container mt-5" id=card>
+   <div class="admit-card-header d-flex justify-content-between">
+     <h4  class=" pt-3 pb-2"  style="color: rgba(0, 65, 169, 0.796);">Admit Card</h4>
+     <img style="height: 5rem; width: 5rem;" src="./assets/imgs/images-removebg-preview (6).png" alt="">
+   </div>
+   <div class="sub-card">
+     <div class="profile">
+        <img id="img" src="https://st2.depositphotos.com/1006318/5909/v/450/depositphotos_59094701-stock-illustration-businessman-profile-icon.jpg" alt="">
+     </div>
+    <div class="info">
+        <div class="row">
+            <div class="col col-xl-6 col-6">
+                <div class="info-div">
+                <h6 style="color: black;">Full Name</h6>
+                <h6 style="color: rgb(83, 83, 83);font-size: 0.8rem;" id="nameH">Bilal Akhtar</h6>
+                </div>
+            </div>
+             <div class="col col-xl-6 col-6">
+                <div class="info-div">
+                <h6 style="color: black;">Roll</h6>
+                <h6 style="color: rgb(83, 83, 83);font-size: 0.8rem;" id="rollH">363903</h6>
+                </div>
+            </div>
+             <div class="col col-xl-6 col-6">
+                <div class="info-div">
+                <h6 style="color: black;">Institution</h6>
+                <h6 style="color: rgb(83, 83, 83);font-size: 0.8rem;">SMIT</h6>
+                </div>
+            </div>
+             <div class="col col-xl-6 col-6">
+                <div class="info-div">
+                <h6 style="color: black;">Course</h6>
+                <h6 style="color: rgb(83, 83, 83);font-size: 0.8rem;" id="courseH">Web and Mobile</h6>
+                </div>
+            </div>
+            
+        </div>
+    </div>
+   </div>
+      <div class="signature mt-5 mb-0">
+        <p style="color: #3c3c3c;font-size: 0.95rem;font-weight: 600;" class="sign">Authorized signature:</p>
+          <p style="color:rgb(0, 0, 0);font-size: 0.9rem;font-weight: 600;">Note: Bring this card on examamination day</p>
+        <!-- <hr color="red"> -->
+    </div>
+
+
+ </div>
+
+
+
+<script src="./app.js"></script>    
+</body>
+</html>
